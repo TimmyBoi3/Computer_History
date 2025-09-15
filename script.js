@@ -86,3 +86,13 @@ buttons.forEach(button => {
     `;
   });
 });
+
+document.querySelector('.navbut a[href="#4"]').addEventListener('click', () => {
+    const overlay = document.getElementById('flashOverlay');
+    const sound = document.getElementById('flashSound');
+    sound.currentTime = 0; // rewind to start
+    sound.play();
+    overlay.style.opacity = 1;
+    setTimeout(() => overlay.style.opacity = 0, 1000);
+});
+

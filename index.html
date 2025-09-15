@@ -7,6 +7,8 @@
   <link  rel="stylesheet" href="style.css">
 </head>
 <body id="1">
+  <div id="flashOverlay"></div>
+  <audio id="flashSound" src="Cave1.ogg" preload="auto"></audio>
   <div class="background">
     <img class="image1" src="1.png" alt="bg">
     <div class="main">
@@ -16,16 +18,17 @@
         </div>
           <nav class="navbut">
             <a href="#1">Home</a>
-            <a href="#2">Conclusion</a>
-            <a href="#3">Surprise</a>
+            <a href="#2">Milestones</a>
+            <a href="#3">Conclusion</a>
+            <a href="#4">Surprise!</a>
           </nav>
         </div>
       </div>
       <div class="intro_container">
         <div class="intro">
           <div class="intro_text">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg/1280px-Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg" alt="The Analytical Engine by Charles Babbage" class="anal_engine">
             <h2>Milestones in<br>Computer History</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg/1280px-Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg" alt="The Analytical Engine by Charles Babbage" class="anal_engine">
             <p class="indent">
             Computers have come a long way from being simple machines to the powerful tools we use today. The journey started with early inventions like Charles Babbage’s mechanical engines and Ada Lovelace’s first computer program. Over time, important discoveries such as the transistor, microprocessor, and personal computers brought technology into homes and workplaces. Later, the internet, smartphones, and artificial intelligence changed the way people live, learn, and connect with each other. Looking at these milestones helps us understand how computers have grown over the years and why they are now a big part of everyday life.
             </p>
@@ -33,7 +36,7 @@
         </div>
       </div>
       <div class="interact_container">
-          <h2>Select a Milestone</h2>
+          <h2 id="2">Select a Milestone</h2>
           <p>Click milestone to see details here.</p>
           <div class="button_container"></div>
             <nav id="timeline" aria-label="Milestones timeline">
@@ -55,7 +58,7 @@
             </div>
           </div>
       </div>
-      <div id="2" class="conclusion_container">
+      <div id="3" class="conclusion_container">
         <div class="conclusion_text">
           <h2>Conclusion</h2>
           <p class="indent">
@@ -63,8 +66,25 @@
           </p> 
         </div>
       </div>
+      <div class="references_container">
+        <div class="references_text">
+          <h2>References</h2>
+          <ul>
+            <li><a href="https://en.wikipedia.org/wiki/Abacus" target="_blank">Abacus (c. 2700 BC)</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Analytical_Engine" target="_blank">Analytical Engine (1837)</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Tabulating_machine" target="_blank">Tabulating Machine (1890)</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/ENIAC" target="_blank">ENIAC (1945)</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Transistor" target="_blank">Transistor (1947)</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Integrated_circuit" target="_blank">Integrated Circuit (1958)</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Microprocessor" target="_blank">Microprocessor (1971)</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Personal_computer" target="_blank">Personal Computers (1970s–1980s)</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/World_Wide_Web" target="_blank">World Wide Web (1991)</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Artificial_intelligence" target="_blank">Artificial Intelligence (2010s–Present)</a></li>
+            <li><a href="https://www.instagram.com/nansyah.05" target="_blank">Background: nansyah.05</a></li>
+          </ul>
+        </div>
+      </div>
     </div>
-
   <script src="script.js"></script>
   </div>
 </body>
